@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h2>Welcome {{ session.name }}</h2>
+<h3>Total: ₹{{ total }}</h3>
+
+<a href="/add">Add Expense</a> |
+<a href="/logout">Logout</a>
+
+<table>
+<tr>
+    <th>Title</th><th>Amount</th><th>Category</th><th>Date</th><th>Action</th>
+</tr>
+{% for e in expenses %}
+<tr>
+    <td>{{ e.title }}</td>
+    <td>{{ e.amount }}</td>
+    <td>{{ e.category }}</td>
+    <td>{{ e.expense_date }}</td>
+    <td>
+        <a href="/edit/{{ e.id }}">Edit</a>
+        <a href="/delete/{{ e.id }}">Delete</a>
+    </td>
+</tr>
+{% endfor %}
+</table>
+</body>
+</html>

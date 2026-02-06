@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Expense</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h2>Edit Expense</h2>
+<form method="POST">
+    <input name="title" value="{{ expense.title }}" required>
+    <input name="amount" value="{{ expense.amount }}" required>
+    <input name="category" value="{{ expense.category }}">
+    <input type="date" name="date" value="{{ expense.expense_date }}">
+    <button>Update</button>
+</form>
+<a href="/dashboard">Back</a>
+</body>
+</html>

@@ -1,0 +1,28 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    padding: 40px;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    width: 300px;
+}
+
+input, button {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
